@@ -59,5 +59,5 @@ Part C (SMS spam): `python Text/ML2.py`
 
 
 ## Run GUI
-streamlit app.py
+streamlit run app.py
 >>>>>>> f28f9cc90529bca84d44900314c69d866ccf1b8d
