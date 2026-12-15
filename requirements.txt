@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 streamlit
 numpy
 pandas
@@ -20,3 +21,27 @@ torch
 torchvision
 kagglehub
 >>>>>>> f28f9cc90529bca84d44900314c69d866ccf1b8d
+=======
+<<<<<<< HEAD
+streamlit
+numpy
+pandas
+scikit-learn==1.9.1
+joblib
+pyarrow
+Pillow
+scikit-image
+=======
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+joblib
+jupyter
+torch
+torchvision
+kagglehub
+>>>>>>> f28f9cc90529bca84d44900314c69d866ccf1b8d
+>>>>>>> a73c90f5d4e37ddf247f0465e76d3ca662c7c264
